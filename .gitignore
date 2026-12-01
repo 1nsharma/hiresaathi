@@ -1,5 +1,9 @@
 node_modules/
-.next/
 dist/
-build/
+backend/dist/
+backend/data/*.db*
+.env
+backend/.env
 *.log
+*.zip
+coverage/
